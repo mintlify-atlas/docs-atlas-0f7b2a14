@@ -1,122 +1,99 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "Dart Programming Course",
+  "theme": "palm",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
-  },
-  "favicon": "/favicon.svg",
-  "navigation": {
-    "tabs": [
-      {
-        "tab": "Guides",
-        "groups": [
-          {
-            "group": "Getting started",
-            "pages": [
-              "index",
-              "quickstart",
-              "development"
-            ]
-          },
-          {
-            "group": "Customization",
-            "pages": [
-              "essentials/settings",
-              "essentials/navigation"
-            ]
-          },
-          {
-            "group": "Writing content",
-            "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
-            ]
-          },
-          {
-            "group": "AI tools",
-            "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "API reference",
-        "groups": [
-          {
-            "group": "API documentation",
-            "pages": [
-              "api-reference/introduction"
-            ]
-          },
-          {
-            "group": "Endpoint examples",
-            "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
-            ]
-          }
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "primary": "#0175C2",
+    "light": "#29B6F6",
+    "dark": "#01579B"
   },
   "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
     "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
+      "type": "github",
+      "href": "https://github.com/NormandoRamirezDelgado/6C-Febrero-2026"
     }
-  },
-  "contextual": {
-    "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "github": "https://github.com/NormandoRamirezDelgado/6C-Febrero-2026"
     }
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "introduction",
+          "setup"
+        ]
+      },
+      {
+        "group": "Fundamentals",
+        "pages": [
+          "fundamentals/hello-world",
+          "fundamentals/variables",
+          "fundamentals/data-types",
+          "fundamentals/constants",
+          "fundamentals/type-conversions"
+        ]
+      },
+      {
+        "group": "Operators",
+        "pages": [
+          "operators/arithmetic",
+          "operators/assignment",
+          "operators/comparison",
+          "operators/logical",
+          "operators/ternary"
+        ]
+      },
+      {
+        "group": "Control Flow",
+        "pages": [
+          "control-flow/if-statements",
+          "control-flow/switch-statements",
+          "control-flow/for-loops",
+          "control-flow/while-loops",
+          "control-flow/do-while-loops"
+        ]
+      },
+      {
+        "group": "Functions",
+        "pages": [
+          "functions/basics",
+          "functions/return-values",
+          "functions/parameters",
+          "functions/optional-parameters",
+          "functions/named-parameters",
+          "functions/arrow-functions"
+        ]
+      },
+      {
+        "group": "Data Structures",
+        "pages": [
+          "data-structures/lists",
+          "data-structures/list-operations",
+          "data-structures/iterating-lists",
+          "data-structures/maps",
+          "data-structures/map-operations",
+          "data-structures/advanced-maps"
+        ]
+      },
+      {
+        "group": "Input & Output",
+        "pages": [
+          "io/user-input"
+        ]
+      },
+      {
+        "group": "Practical Exercises",
+        "pages": [
+          "exercises/loops",
+          "exercises/lists",
+          "exercises/grade-calculator",
+          "exercises/student-management"
+        ]
+      }
+    ]
   }
 }

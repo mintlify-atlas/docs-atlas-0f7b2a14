@@ -1,0 +1,149 @@
+---
+title: 'Return Values'
+description: 'Learn how to return values from functions in Dart'
+---
+
+## Introduction
+
+Functions can return values to the calling code, making them more powerful and flexible. Instead of just performing actions, functions can compute and return results.
+
+## Basic Return Syntax
+
+To return a value from a function, specify the return type and use the `return` keyword:
+
+```dart
+int operacion() {
+  int valorUno = 10;
+  int valorDos = 15;
+  int suma = valorUno + valorDos;
+  return suma;
+}
+```
+
+### Key Components
+
+- **Return type**: `int` - specifies what type of value the function returns
+- **return statement**: Returns the computed value back to the caller
+- **Local variables**: Variables defined inside the function are only accessible within it
+
+## Using Return Values
+
+There are multiple ways to use the value returned by a function:
+
+### Direct Print
+
+Print the returned value directly:
+
+```dart
+print(operacion());
+// Output: 25
+```
+
+### Store in Variable
+
+Capture the return value in a variable for later use:
+
+```dart
+int resultado = operacion();
+print('El Resultado de la Función es: $resultado');
+// Output: El Resultado de la Función es: 25
+```
+
+### String Interpolation
+
+Embed the function call directly in a string:
+
+```dart
+print('El Resultado de la Función es: ${operacion()}');
+// Output: El Resultado de la Función es: 25
+```
+
+## Complete Example
+
+```dart
+int operacion(){
+  int valorUno = 10;
+  int valorDos = 15;
+  int suma = valorUno + valorDos;
+  return suma;
+}
+
+void main() {
+  //Una forma de uso con Retorno
+  print(operacion());
+
+  //Otra forma es:
+  int resultado = operacion();
+  print('El Resultado de la Función es: $resultado');
+
+  //Otra más
+  print('El Resultado de la Función es: ${operacion()}');
+}
+```
+
+## Common Return Types
+
+<CardGroup cols={2}>
+  <Card title="int" icon="hashtag">
+    Returns integer numbers
+    ```dart
+    int sumar(int a, int b) => a + b;
+    ```
+  </Card>
+  <Card title="double" icon="decimal">
+    Returns decimal numbers
+    ```dart
+    double dividir(int a, int b) => a / b;
+    ```
+  </Card>
+  <Card title="String" icon="text">
+    Returns text values
+    ```dart
+    String saludar() => 'Hola';
+    ```
+  </Card>
+  <Card title="bool" icon="toggle-on">
+    Returns true or false
+    ```dart
+    bool esMayor(int a, int b) => a > b;
+    ```
+  </Card>
+</CardGroup>
+
+## Return Statement Rules
+
+<Note>
+- A function with a return type must return a value of that type
+- The `return` statement immediately exits the function
+- Code after a `return` statement won't be executed
+- Functions with non-void return types must have a return statement in all code paths
+</Note>
+
+## Multiple Return Points
+
+Functions can have multiple return statements based on conditions:
+
+```dart
+String obtenerCalificacion(int puntaje) {
+  if (puntaje >= 90) {
+    return 'A';
+  } else if (puntaje >= 80) {
+    return 'B';
+  } else {
+    return 'C';
+  }
+}
+```
+
+<Tip>
+When storing return values in variables, make sure the variable type matches the function's return type, or use `var` to let Dart infer the type.
+</Tip>
+
+## Best Practices
+
+<Check>
+- Always specify the correct return type
+- Use meaningful variable names for stored return values
+- Return early to avoid deep nesting
+- Keep return logic simple and clear
+</Check>
