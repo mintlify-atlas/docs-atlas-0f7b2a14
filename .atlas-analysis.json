@@ -1,0 +1,104 @@
+{
+  "projectType": "general",
+  "projectName": "Dart Programming Course",
+  "projectDescription": "A comprehensive Dart programming tutorial covering fundamentals, control flow, functions, and data structures through 33 practical lessons.",
+  "theme": "palm",
+  "primaryColor": "#0175C2",
+  "lightColor": "#29B6F6",
+  "darkColor": "#01579B",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "introduction",
+          "setup"
+        ]
+      },
+      {
+        "group": "Fundamentals",
+        "pages": [
+          "fundamentals/hello-world",
+          "fundamentals/variables",
+          "fundamentals/data-types",
+          "fundamentals/constants",
+          "fundamentals/type-conversions"
+        ]
+      },
+      {
+        "group": "Operators",
+        "pages": [
+          "operators/arithmetic",
+          "operators/assignment",
+          "operators/comparison",
+          "operators/logical",
+          "operators/ternary"
+        ]
+      },
+      {
+        "group": "Control Flow",
+        "pages": [
+          "control-flow/if-statements",
+          "control-flow/switch-statements",
+          "control-flow/for-loops",
+          "control-flow/while-loops",
+          "control-flow/do-while-loops"
+        ]
+      },
+      {
+        "group": "Functions",
+        "pages": [
+          "functions/basics",
+          "functions/return-values",
+          "functions/parameters",
+          "functions/optional-parameters",
+          "functions/named-parameters",
+          "functions/arrow-functions"
+        ]
+      },
+      {
+        "group": "Data Structures",
+        "pages": [
+          "data-structures/lists",
+          "data-structures/list-operations",
+          "data-structures/iterating-lists",
+          "data-structures/maps",
+          "data-structures/map-operations",
+          "data-structures/advanced-maps"
+        ]
+      },
+      {
+        "group": "Input & Output",
+        "pages": [
+          "io/user-input"
+        ]
+      },
+      {
+        "group": "Practical Exercises",
+        "pages": [
+          "exercises/loops",
+          "exercises/lists",
+          "exercises/grade-calculator",
+          "exercises/student-management"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Complete Dart syntax coverage",
+    "33 hands-on examples",
+    "Progressive difficulty levels",
+    "Practical exercises and assignments",
+    "Data structure manipulation",
+    "User input handling"
+  ],
+  "publicApiSurface": [
+    "Variables: int, double, String, bool, dynamic",
+    "Operators: Arithmetic (+, -, *, /, %), Logical (&&, ||, !), Comparison (==, !=, <, >, <=, >=)",
+    "Control Flow: if/else, switch, for, while, do-while",
+    "Functions: void functions, return values, parameters, optional/named parameters, arrow functions",
+    "Lists: List<T>, add(), remove(), length, contains(), indexOf()",
+    "Maps: Map<K,V>, containsKey(), containsValue(), keys, values",
+    "I/O: print(), stdin.readLineSync()"
+  ]
+}
